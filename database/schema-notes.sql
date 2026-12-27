@@ -1,0 +1,3 @@
+-- PostgreSQL database: internai
+-- Tables are managed by Spring Data JPA at startup.
+-- Create database separately: CREATE DATABASE internai;
